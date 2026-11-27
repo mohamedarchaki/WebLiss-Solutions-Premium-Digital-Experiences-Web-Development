@@ -30,7 +30,7 @@ function Underline() {
 }
 
 export default function Footer() {
-  const year = new Date().getFullYear();
+  const year = 2026;
   const hasContact = Boolean(site.email || site.whatsapp);
 
   return (
